@@ -86,4 +86,4 @@ Want it gone? Delete the folder. Your save opens fine without it; only the excha
 
 Found a bug or have an idea? [Open an issue](../../issues) and attach your log from [smapi.io/log](https://smapi.io/log).
 
-<div align="center"><sub>Valley Exchange is a fan-made mod. The art it ships with is original; the Trade Yard is put together from the game's own tiles while you play. Stardew Valley belongs to ConcernedApe.</sub></div>
+<div align="center"><sub>Valley Exchange is a fan-made mod. The art it ships with is original; the Trade Yard is put together from the game's own tiles while you play. The mod is free to use, change and share under the <a href="LICENSE">MIT license</a>. Stardew Valley and its art belong to ConcernedApe.</sub></div>

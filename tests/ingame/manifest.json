@@ -1,0 +1,1 @@
+{ "Name": "ExchangeHarness", "Author": "local", "Version": "1.0.0", "Description": "Automated checks for Valley Exchange", "UniqueID": "ValleyExchange.Harness", "EntryDll": "ExchangeHarness.dll", "Dependencies": [{ "UniqueID": "ValleyExchange.Market" }] }

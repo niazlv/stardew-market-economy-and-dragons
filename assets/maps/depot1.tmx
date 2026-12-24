@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" orientation="orthogonal" renderorder="right-down" width="13" height="12" tilewidth="16" tileheight="16" infinite="0" nextlayerid="50" nextobjectid="5000">
+ <properties>
+  <property name="Warp" value="6 12 ValleyExchange_Yard 10 14"/>
+  <property name="AmbientLight" value="60 70 35"/>
+  <property name="AmbientNightLight" value="120 125 40"/>
+  <property name="DayTiles" value="Front 2 1 256 Front 2 2 288"/>
+  <property name="NightTiles" value="Front 2 1 1253 Front 2 2 1285"/>
+  <property name="WindowLight" value="2 3 4"/>
+  <property name="Light" value="7 2 4"/>
+ </properties>
+ <tileset firstgid="1" name="walls_and_floors" tilewidth="16" tileheight="16" tilecount="688" columns="16">
+  <image source="walls_and_floors.png" width="256" height="688"/>
+ </tileset>
+ <tileset firstgid="689" name="townInterior" tilewidth="16" tileheight="16" tilecount="2176" columns="32">
+  <image source="townInterior.png" width="512" height="1088"/>
+ </tileset>
+ <layer id="1" name="Back" width="13" height="12">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,297,297,297,297,297,297,297,297,297,297,297,0,
+0,313,313,313,313,313,313,313,313,313,313,313,0,
+0,356,355,356,355,356,355,356,355,356,355,356,0,
+0,340,339,340,339,340,339,340,339,340,339,340,0,
+0,356,355,356,355,356,355,356,355,356,355,356,0,
+0,340,339,340,339,340,339,340,339,340,339,340,0,
+0,356,355,356,355,356,355,356,355,356,355,356,0,
+0,340,339,340,339,340,339,340,339,340,339,340,0,
+0,356,355,356,355,356,355,356,355,356,355,356,0,
+0,340,339,340,339,340,339,340,339,340,339,340,0,
+0,356,355,356,355,356,355,356,355,356,355,356,0
+</data>
+ </layer>
+ <layer id="2" name="Buildings" width="13" height="12">
+  <data encoding="csv">
+698,691,691,691,691,691,691,691,691,691,691,691,700,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,329,329,329,329,329,329,329,329,329,329,329,757,
+753,0,0,0,737,737,737,0,737,737,737,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,2267,2268,2269,2270,0,0,0,0,0,0,0,757,
+753,2299,2300,2301,2302,0,0,0,0,0,2082,2056,757,
+849,0,0,0,0,0,0,0,0,0,0,0,856,
+689,689,689,689,689,689,0,689,689,689,689,689,689
+</data>
+ </layer>
+ <layer id="3" name="Front" width="13" height="12">
+  <data encoding="csv">
+698,691,691,691,691,691,691,691,691,691,691,691,700,
+753,0,945,0,0,0,0,0,0,0,0,0,757,
+753,0,977,0,0,0,0,1516,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+753,2235,2236,2237,2238,0,0,0,0,0,0,0,757,
+753,0,0,0,0,0,0,0,0,0,0,2024,757,
+753,0,0,0,0,0,0,0,0,0,0,0,757,
+849,850,854,854,854,851,0,852,854,854,854,855,856,
+689,689,689,689,689,785,854,819,689,689,689,689,689
+</data>
+ </layer>
+ <objectgroup id="4" name="Buildings">
+  <object id="1" name="TileData" x="64" y="64" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Rack 0"/></properties></object>
+  <object id="2" name="TileData" x="80" y="64" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Rack 0"/></properties></object>
+  <object id="3" name="TileData" x="96" y="64" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Rack 0"/></properties></object>
+  <object id="4" name="TileData" x="128" y="64" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Rack 1"/></properties></object>
+  <object id="5" name="TileData" x="144" y="64" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Rack 1"/></properties></object>
+  <object id="6" name="TileData" x="160" y="64" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Rack 1"/></properties></object>
+  <object id="7" name="TileData" x="16" y="128" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="8" name="TileData" x="16" y="144" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="9" name="TileData" x="32" y="128" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="10" name="TileData" x="32" y="144" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="11" name="TileData" x="48" y="128" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="12" name="TileData" x="48" y="144" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="13" name="TileData" x="64" y="128" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+  <object id="14" name="TileData" x="64" y="144" width="16" height="16"><properties><property name="Action" value="ValleyExchange.Desk depot"/></properties></object>
+ </objectgroup>
+</map>

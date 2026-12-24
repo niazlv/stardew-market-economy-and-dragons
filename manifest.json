@@ -1,0 +1,10 @@
+{
+  "Name": "Valley Exchange",
+  "Author": "niazlv",
+  "Version": "0.3.0",
+  "Description": "A living market economy: supply and demand, rival companies, a depot, workshops and a restaurant, dragon bosses, a tax inspector and family shops. Solo and co-op.",
+  "UniqueID": "ValleyExchange.Market",
+  "EntryDll": "ValleyExchange.dll",
+  "MinimumApiVersion": "4.5.0",
+  "UpdateKeys": [ "GitHub:niazlv/stardew-market-economy-and-dragons" ]
+}

@@ -1,0 +1,93 @@
+Buildings/Barn
+Buildings/Beach Cabin
+Buildings/Big Barn
+Buildings/Big Shed
+Buildings/Deluxe Barn
+Buildings/Deluxe Coop
+Buildings/Fish Pond
+Buildings/Greenhouse
+Buildings/Log Cabin
+Buildings/Mill
+Buildings/Neighbor Cabin
+Buildings/Plank Cabin
+Buildings/Rustic Cabin
+Buildings/Shed
+Buildings/Shipping Bin
+Buildings/Silo
+Buildings/Slime Hutch
+Buildings/Stable
+Buildings/Stone Cabin
+Buildings/Trailer Cabin
+Buildings/Well
+Buildings/houses
+Characters/Abigail
+Characters/Assorted_Fishermen
+Characters/Bouncer
+Characters/Clint
+Characters/ClothesTherapyCharacters
+Characters/Emily
+Characters/Gus
+Characters/LeahExFemale
+Characters/LeahExMale
+Characters/Lewis
+Characters/Marcello
+Characters/Pam
+Characters/Penny
+Data/Locations
+LooseSprites/Cursors
+LooseSprites/Cursors2
+LooseSprites/Cursors_1_6
+LooseSprites/emojis
+Maps/Backwoods
+Maps/Barn
+Maps/Barn3
+Maps/Blacksmith
+Maps/BusStop
+Maps/Cellar
+Maps/CommunityCenter_Refurbished
+Maps/ElliottHouse
+Maps/Farm
+Maps/Festivals
+Maps/FishShop
+Maps/Forest
+Maps/JojaMart
+Maps/ManorHouse
+Maps/Mine
+Maps/Mountain
+Maps/MovieTheater
+Maps/MovieTheaterJoja_TileSheet
+Maps/Saloon
+Maps/SeedShop
+Maps/Shed
+Maps/Shed2
+Maps/Town
+Maps/Trailer
+Maps/Trailer_big
+Maps/WizardHouse
+Maps/fall_Shadows
+Maps/fall_outdoorsTileSheet
+Maps/fall_town
+Maps/paths
+Maps/spring_Shadows
+Maps/spring_outdoorTileSheet_extra
+Maps/spring_outdoorsTileSheet
+Maps/spring_outdoorsTileSheet2
+Maps/spring_town
+Maps/springobjects
+Maps/summer_Shadows
+Maps/summer_outdoorsTileSheet
+Maps/summer_town
+Maps/townInterior
+Maps/townInterior_2
+Maps/walls_and_floors
+Maps/winter_Shadows
+Maps/winter_outdoorsTileSheet
+Maps/winter_town
+TileSheets/Craftables
+TileSheets/Objects_2
+TileSheets/animations
+TileSheets/critters
+TileSheets/furniture
+TileSheets/furniture_2
+TileSheets/furniture_3
+Maps/Mines/mine

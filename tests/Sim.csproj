@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Sim.cs" /><Compile Include="SagaTests.cs;TaxTests.cs;TaxRules.cs;FamilyTests.cs;FamilyRules.cs" /><Compile Include="BusinessTests.cs;PartnerTests.cs" />
+    <Compile Include="../src/Core/**/*.cs" />
+  </ItemGroup>
+</Project>

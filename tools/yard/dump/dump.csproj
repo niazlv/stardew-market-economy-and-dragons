@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net6.0</TargetFramework><Nullable>disable</Nullable><LangVersion>latest</LangVersion><AllowUnsafeBlocks>true</AllowUnsafeBlocks><GP>$(STARDEW_PATH)</GP></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GP)/MonoGame.Framework.dll" /><Reference Include="$(GP)/xTile.dll" /><Reference Include="$(GP)/smapi-internal/TMXTile.dll" /><Reference Include="$(GP)/StardewValley.GameData.dll" /><Reference Include="$(GP)/smapi-internal/Newtonsoft.Json.dll" /><Reference Include="$(GP)/SkiaSharp.dll" />
+  </ItemGroup>
+</Project>

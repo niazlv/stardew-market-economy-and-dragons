@@ -1,0 +1,6 @@
+bin/
+obj/
+local.env
+.DS_Store
+__pycache__/
+*.user

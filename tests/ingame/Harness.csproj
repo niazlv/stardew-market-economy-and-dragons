@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>ExchangeHarness</AssemblyName>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <GamePath Condition="'$(STARDEW_PATH)' != ''">$(STARDEW_PATH)</GamePath>
+    <EnableHarmony>true</EnableHarmony>
+    <EnableModZip>false</EnableModZip>
+    <EnableModDeploy>false</EnableModDeploy>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="quiet/**" />
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
+    <Reference Include="ValleyExchange" HintPath="../../bin/Release/net6.0/ValleyExchange.dll" Private="false" />
+  </ItemGroup>
+</Project>
